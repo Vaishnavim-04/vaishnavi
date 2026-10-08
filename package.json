@@ -1,0 +1,9 @@
+{
+  "name": "rutu-sajag",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:env": "node scripts/build-env.js",
+    "start": "node scripts/build-env.js && node server.js"
+  }
+}
